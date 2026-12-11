@@ -1,0 +1,36 @@
+{
+  "episode_id": "EP_001",
+  "tracks": [
+    {
+      "track_id": "VO_001",
+      "type": "voice_over",
+      "start_seconds": 0,
+      "end_seconds": 5,
+      "speaker": "NARRATOR",
+      "text": "",
+      "source_or_model": "TBD",
+      "license_notes": "",
+      "status": "not_started"
+    },
+    {
+      "track_id": "BGM_001",
+      "type": "background_music",
+      "start_seconds": 0,
+      "end_seconds": 60,
+      "mood": "",
+      "source_or_model": "TBD",
+      "license_notes": "",
+      "status": "not_started"
+    },
+    {
+      "track_id": "SFX_001",
+      "type": "sound_effect",
+      "start_seconds": 2,
+      "end_seconds": 3,
+      "description": "",
+      "source_or_model": "TBD",
+      "license_notes": "",
+      "status": "not_started"
+    }
+  ]
+}
