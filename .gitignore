@@ -1,0 +1,40 @@
+# Kredensial (jangan pernah di-commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+
+# File besar: simpan di penyimpanan terpisah, bukan di Git
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+*.onnx
+
+# Output render sementara
+assets/renders/*
+!assets/renders/README.md
+
+# Sistem & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Untuk kode di masa depan
+__pycache__/
+*.pyc
+.venv/
+node_modules/
